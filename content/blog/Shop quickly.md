@@ -3,14 +3,16 @@ title: Shop quickly
 date: 2024-01-15
 draft: false
 ---
-%%The draft of the unfinished post is in `blogs/Shop quickly - draft`%%
-
-
 ### ***This isn't finished however I had to publish something or [loose money](https://www.beeminder.com/lroberts/blog-post)***
 
-There are many things that demand your attention, but one that I find especially irritating is the need to buy food. As a kid, the fridge would always refill when supplies run low. It was a natural equilibrium/stable state/something} like how the tide always comes back up, or [forrests regrow after a fire](https://en.wikipedia.org/wiki/Secondary_succession). Unfortunately for my 10 y/o self the invisible forces that kept the fridge full were adults.
+{something about how is the target audience is and what I promise.}
 
-Looking back I'm surprised that adults didn't complain about grocery shopping. Unlike other chores -- like folding washing --  shopping isn't meditative of satisfying. It's out in the real world with 
+---
+There are many things that demand your attention, but one that's especially irritating is the need to buy food. As a kid, the fridge would automatically refill when it didn't have enough food. I thought this was one of those "invisible forces" that maintained balance like how you automatically get tired if you don't sleep, or hungry if you don't eat.
+
+Unfortunately, me the "invisible forces" that kept the fridge full weren't homeostaic processes like the circadian rythem or negative feedback from Leptin, it was my parents.
+
+Shopping would be fine to do if it was meditative or relaxing like how folding washing or sweeping is, but shopping isn't meditative or relaxing -- {}. In fact, I'm suprised that adults didn't complain so much much about shopping. It's out in the real world where with stimuli
 
 One day, I decided I it was enough and I would have to [do something](you can just do things).
 
