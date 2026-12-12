@@ -1,4 +1,6 @@
 ---
+title: "Ordering global priorities"
+date: 2026-11-18
 draft: true
 ---
 

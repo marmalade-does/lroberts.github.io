@@ -1,6 +1,6 @@
 ---
-title: "Test post"
-date: 2024-01-15
+title: "My Routine"
+date: 2026-11-18
 draft: true
 ---
 > The cost of a thing is the amount of what I will call life which is required to be exchanged for it, immediately or in the long run."

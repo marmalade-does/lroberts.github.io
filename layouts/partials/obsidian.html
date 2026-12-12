@@ -1,0 +1,29 @@
+{{- /*
+  Renders a page's markdown after converting Obsidian-only syntax:
+    %%comment%%          -> removed
+    ![[img.png|300]]     -> <img> from utils/media (optional width)
+    [[Note#heading|txt]] -> link to that note's page, or plain text if the note isn't built (e.g. a draft)
+  Usage: {{ partial "obsidian.html" . }}
+*/ -}}
+{{- $raw := .RawContent | replaceRE `(?s)%%.*?%%` "" -}}
+
+{{- range findRE `!\[\[[^\]]+\]\]` $raw -}}
+  {{- $parts := split (strings.TrimSuffix "]]" (strings.TrimPrefix "![[" .)) "|" -}}
+  {{- $name := index $parts 0 | strings.TrimSpace -}}
+  {{- $src := printf "utils/media/%s" (replace $name " " "%20") | relURL -}}
+  {{- $width := "" -}}
+  {{- if gt (len $parts) 1 }}{{ $width = printf ` width="%s"` (index $parts 1 | strings.TrimSpace) }}{{ end -}}
+  {{- $raw = replace $raw . (printf `<img src="%s" alt="%s"%s>` $src $name $width) -}}
+{{- end -}}
+
+{{- $pages := dict -}}
+{{- range $p := site.RegularPages }}{{ with $p.File }}{{ $pages = merge $pages (dict .ContentBaseName $p) }}{{ end }}{{ end -}}
+{{- range $m := findRE `\[\[[^\]]+\]\]` $raw -}}
+  {{- $parts := split (strings.TrimSuffix "]]" (strings.TrimPrefix "[[" $m)) "|" -}}
+  {{- $target := index (split (index $parts 0) "#") 0 | strings.TrimSpace -}}
+  {{- $text := cond (gt (len $parts) 1) (index $parts 1) (index $parts 0) -}}
+  {{- $html := $text -}}
+  {{- with index $pages (path.Base $target) }}{{ $html = printf `<a href="%s">%s</a>` .RelPermalink $text }}{{ end -}}
+  {{- $raw = replace $raw $m $html -}}
+{{- end -}}
+{{- .RenderString (dict "display" "block") $raw -}}

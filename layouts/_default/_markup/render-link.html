@@ -3,3 +3,4 @@
   {{- $url = strings.TrimPrefix "/" $url | relURL -}}
 {{- end -}}
 <a href="{{ $url }}"{{ with .Title }} title="{{ . }}"{{ end }}>{{ .Text | safeHTML }}</a>
+{{- /* No trailing whitespace: anything after </a> renders as a space after every link. */ -}}

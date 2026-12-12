@@ -1,6 +1,6 @@
 ---
-title: "Test post"
-date: 2024-01-15
+title: "Chinese rooms confusions understanding"
+date: 2026-11-18
 draft: true
 ---
 Philosophy of mind has many thought experiments that would be impossible in real life, some about [colorless rooms](https://en.wikipedia.org/wiki/Knowledge_argument), [human-like zombies](https://en.wikipedia.org/wiki/Philosophical_zombie), [brains made out of ants](https://faculty.ucr.edu/~eschwitz/SchwitzPapers/USAconscious-140721.htm#:~:text=The%20Antarean%20antheads,dance%2C%20then%2C%20love%3F%E2%80%9D), and more.

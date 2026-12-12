@@ -1,6 +1,6 @@
 ---
-title: Welcome!
-date: 2024-01-15
+title: "Lurkers assemble!"
+date: 2026-11-18
 draft: true
 ---
 Hi, I'd Like Some Help.

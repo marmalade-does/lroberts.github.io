@@ -1,6 +1,8 @@
 baseURL = "https://lukasrobertson.org/"
 languageCode = "en-us"
 title = "Lukas Robertson"
+# Obsidian templates live in the vault but must not be built as pages
+ignoreFiles = ['utils/templates/']
 
 [params]
   description = "Lukas Robertson — genetics and informatics student based in Barcelona."

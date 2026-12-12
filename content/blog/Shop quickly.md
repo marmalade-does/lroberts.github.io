@@ -1,6 +1,6 @@
 ---
-title: Shop quickly
-date: 2024-01-15
+title: "Shop quickly"
+date: 2026-11-20
 draft: false
 ---
 ### ***This isn't finished however I had to publish something or [loose money](https://www.beeminder.com/lroberts/blog-post)***
@@ -10,16 +10,15 @@ draft: false
 ---
 There are many things that demand your attention, but one that's especially irritating is the need to buy food. As a kid, the fridge would automatically refill when it didn't have enough food. I thought this was one of those "invisible forces" that maintained balance like how you automatically get tired if you don't sleep, or hungry if you don't eat.
 
-Unfortunately, me the "invisible forces" that kept the fridge full weren't homeostaic processes like the circadian rythem or negative feedback from Leptin, it was my parents.
+Unfortunately for me, the "invisible forces" that kept the fridge full weren't homeostaic processes like the circadian rythem or negative feedback from Leptin, it was my parents.
 
-Shopping would be fine to do if it was meditative or relaxing like how folding washing or sweeping is, but shopping isn't meditative or relaxing -- {}. In fact, I'm suprised that adults didn't complain so much much about shopping. It's out in the real world where with stimuli
-
-One day, I decided I it was enough and I would have to [do something](you can just do things).
+Some chores are meditative or relaxing, like folding washing and sweeping are, but shopping isn't. In fact, I'm suprised that adults didn't complain so much much about shopping, it's out in the real world with annoying stimuli, forced social interactions and continuous [option paralysis](the book where he said that too many options in supermarket is bad). So one day, I decided it was enough and I would have to [do something](you can just do things).
 
 So, what did I learn?
 
 ### Memorise the ailes
 
+Although supermarkets are organised to be intuitive to navigate -- eg. carrots are near the onions but far from the washing detergent. -- it's still easy 
 Every supermarket is organised different.
 
 
@@ -64,3 +63,4 @@ And then the best solution is: *don't bother with this mess and buy online.*
 
 
 
+[^1]: Link that book where he said that too many options in the supermarket is bad.

@@ -1,6 +1,6 @@
 ---
-title: "Test post"
-date: 2024-01-15
+title: "RL is valenced experience?"
+date: 2026-11-18
 draft: true
 ---
 Is RL valenced experience?

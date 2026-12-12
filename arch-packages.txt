@@ -1,4 +1,0 @@
-# Arch packages to build/preview locally: hugo server   (CI uses its own Hugo, see .github/workflows)
-# Install: sed 's/#.*//' arch-packages.txt | xargs sudo pacman -S --needed
-hugo                    # Arch's build is extended; site needs v0.123+
-git                     # CV date in deploy.yml comes from git log

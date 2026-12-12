@@ -4,7 +4,7 @@ description: "Lukas Robertson — genetics and informatics student based in Barc
 
 Hi, I'm Lukas!
 
-Right now, my focus is university. I'm pursuing a double bachelor's degree in genetics and informatics, and in my spare time I read, binge [MIT OCW courses](https://ocw.mit.edu), and not much else.
+Right now my focus is university. I'm pursuing a double bachelor's degree in genetics and informatics, and in my spare time I read, binge [MIT OCW courses](https://ocw.mit.edu), and not much else.
 
 I'm based in Barcelona.
 
@@ -19,4 +19,3 @@ My CV can be found [here](/assets/cvs/public_current_cv.pdf) <span id="cv-date">
 
 All anonymous feedback is really appreciated [here](https://www.admonymous.co/lroberts).
 
-I declare [Crocker's rules](http://sl4.org/crocker.html).

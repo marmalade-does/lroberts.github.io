@@ -8,38 +8,30 @@ Hugo static site deployed to GitHub Pages at `https://lukasrobertson.org/` (repo
 - **Deploy:** Push to `main` triggers GitHub Actions (`.github/workflows/`) which builds with `hugo --minify` and deploys to GitHub Pages
 - **Dev server:** `hugo server`
 
-## Project Structure
+## Obsidian workflow
 
-```
-content/
-  _index.md              # Homepage content
-  blog/
-    _index.md            # Blog listing page
-    test-post.md         # Blog posts go here
-layouts/
-  index.html             # Homepage template (just renders .Content)
-  _default/
-    baseof.html          # Base template (nav, styles, footer, CV date script)
-    list.html            # Section listing template (blog index)
-    single.html          # Single page template (has wikilink regex processing)
-    _markup/
-      render-link.html   # Markdown link render hook (see gotcha below)
-  shortcodes/
-    wikilink.html        # [[wikilink]] shortcode for blog cross-references
-static/
-  images/                # Profile photo etc.
-  assets/
-    favicon.png
-    cvs/                 # CV PDFs and metadata
-hugo.toml                # Site config
-```
+`content/` is an Obsidian vault (`.obsidian/` is gitignored). Write in Obsidian, push to publish.
 
-## Key Details
+- **Posts** go in `content/blog/`. Everything there is a **draft by default** (`cascade` in `blog/_index.md`); set `draft: false` to publish. Empty `Untitled.md` files Obsidian creates therefore never go live.
+- **Side notes/stubs** go in `content/blog/notes/`: linkable via wikilinks but not shown in the blog listing.
+- **Images** go in `content/utils/media/` (Obsidian's attachment folder), served at `/utils/media/`.
+- **Template:** `content/utils/templates/Blog post.md` (title, date, `draft: true`); excluded from the build via `ignoreFiles`.
+- Frontmatter: `title`, `date`, `draft`. Undated pages are left out of the blog listing.
+- Preview drafts locally with `hugo server -D`.
 
-- **No theme** — all templates are in `layouts/`
-- **Goldmark unsafe mode** is enabled (`markup.goldmark.renderer.unsafe = true`) so raw HTML in markdown works
-- **Wikilinks:** `single.html` post-processes content with regex to convert `[[slug]]` and `[[slug|text]]` into blog links
-- **CV date:** `baseof.html` has a script that fetches `assets/cvs/cv-meta.json` for the CV's last-updated date. The JSON is auto-generated during CI from git history
+## Obsidian syntax
+
+`layouts/partials/obsidian.html` renders a page's raw markdown after converting:
+- `%%comment%%` → removed (also from meta descriptions, which `baseof.html` builds from this partial rather than `.Summary`)
+- `![[img.png]]` / `![[img.png|300]]` → `<img>` from `utils/media/`
+- `[[Note]]`, `[[Note|text]]`, `[[Note#heading]]` → link to the page whose filename matches; plain text if that page isn't built (e.g. a draft)
+
+`single.html` uses this partial instead of `.Content`.
+
+## Layout notes
+
+- `baseof.html` holds nav, all CSS, footer and the CV-date script. Body is a flex column so the footer sits at the bottom of short pages.
+- Render hooks must not end with whitespace after `</a>`, or every link gets a trailing space (hence the `{{- ... -}}` at the end of `render-link.html`).
 
 ## Internal Links
 
